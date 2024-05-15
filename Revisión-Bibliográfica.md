@@ -46,7 +46,7 @@ Centralizar la gestión de red manejada por un solo controlador SDN, lo que lo c
 
 En conclusión, las Redes Definidas por Software es un acercamiento a las redes que permite una administración del plano de control más centralizada comparada a enfoques más tradicionales el cual debe ser planteado de forma correcta para evitar o disminuir la posibilidad de que se caiga la red, y aprovechar los beneficios de replicabilidad flexibilidad y configuración remota.
 
-Referencias
+### Referencias
 [1]	 S. H. Haji, «Comparison of Software Defined Networking with Traditional Networking», AJRCoS, vol. 9, no. 2, pp. 1–18, May 2021. Changes were made. https://journalajrcos.com/index.php/AJRCOS/article/view/169/337
 
 [2]	 D. S. Rana, S. A. Dhondiyal, and S. K. Chamoli, “Software Defined Networking (SDN) Challenges, issues and Solution,” researchgate, Jan. 31, 2019. https://www.researchgate.net/profile/Deepak-Rana-7/publication/331275404_Software_Defined_Networking_SDN_Challenges_issues_and_Solution/links/5c6f9ff9a6fdcc471591ad4f/Software-Defined-Networking-SDN-Challenges-issues-and-Solution.pdf
